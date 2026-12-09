@@ -7,6 +7,18 @@
 - **Live app:** https://healvio.web.app (installable on Android and iPhone)
 - **Built for:** PayPal AI Hackathon 2026, "Build What's Next with PayPal and AI"
 - **Demo video and full story:** see our Devpost page
+### The Problem
+For millions of patients in rural India, digital healthcare is out of reach. They cannot read, they do not know how to navigate complex digital payments, and they struggle with English. Most telemedicine apps leave them behind.
+
+### The Solution
+Healvio was built for the patients who are usually left out. 
+
+It removes every barrier to care:
+1. **Family Payments:** A son in another city can securely pay for his mother's consultation via PayPal, even if she doesn't have a bank account.
+2. **True Language Access:** The entire consultation, e-prescription, and AI summary are translated into her local language and **read aloud** to her.
+3. **Doorstep Delivery:** Medicines are ordered and delivered straight to her door with live tracking.
+
+*Healvio is not just a telemedicine app. It is a lifeline that connects families, breaks down literacy barriers, and delivers care with dignity.
 
 Healvio is one installable web app with four roles: **Patient**, **Doctor**, **Medical store** and **Admin**. It carries a patient from "I feel unwell" to "my medicines are at my door": find the right doctor with AI, book, pay with PayPal, consult by video and chat in their own language, get an e-prescription and an AI summary, then order medicines and track the delivery live.
 
